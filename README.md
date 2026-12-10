@@ -140,7 +140,7 @@ Execute the program using runserver command.
 </html>
 ```
 ## OUTPUT
-![alt text](<Screenshot 2024-11-06 102550.png>)
+<img width="1256" height="707" alt="image" src="https://github.com/user-attachments/assets/46546b6b-082b-4332-a52f-8f05a50a2a87" />
 
 
 ## RESULT
